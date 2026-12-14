@@ -1,6 +1,6 @@
 cask "llamamate" do
-  version "2.5.9"
-  sha256 "66decf24422f78d91628098df61cf56e4848c6719aea859a4a138c1162374db9"
+  version "2.6.0"
+  sha256 "42853944788c6151ef885b78e054fb80791d5eead94397c7204b9a024e9157f6"
 
   url "https://github.com/Ito-69/llama.cpp_install_on_macos/releases/download/v#{version}/LlamaMate-#{version}.dmg"
   name "LlamaMate"
